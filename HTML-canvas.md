@@ -1,0 +1,1 @@
+This project uses the built in HTML canvas API to display primitive shapes.
